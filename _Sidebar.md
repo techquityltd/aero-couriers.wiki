@@ -3,7 +3,8 @@
 - [[Introduction]]
 - [[Installation]]
 - [[Connectors]]
-- [[Refresh Services]]
+- [[Services]]
+- [[Shipments]]
 
 ## Couriers
 * [[UPS]]
