@@ -16,9 +16,6 @@ php artisan migrate
 ```
 
 ## Setup
-Once the package has been installed we need to import the couriers service, you can do this by going to Modules -> Courier Manager and in the top  right you have some options, click this then go to services, then again in the top right you need to refresh services, this will add the services.
-
-
-![4](https://user-images.githubusercontent.com/70376781/191821872-8abb70f4-5867-415a-8cd5-d08fa7e7584c.mp4)
+1. [[Refresh Services]]
 
 
