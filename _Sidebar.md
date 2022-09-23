@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[Connectors]]
 - [[Services]]
+- [[Fulfilment Methods]
 - [[Shipments]]
 
 ## Couriers
