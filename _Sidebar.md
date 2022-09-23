@@ -2,12 +2,11 @@
 
 - [[Introduction]]
 - [[Installation]]
-
+- [[Refresh Services]]
 ## Couriers
-
-- [[UPS]]
-- [[FedEx]]
-- [[Royal Mail]]
+* [[UPS]]
+* [[FedEx]]
+* [[Royal Mail]]
 
 ## Development
 - [[Creating a new courier]]
