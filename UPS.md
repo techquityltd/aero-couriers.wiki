@@ -16,6 +16,8 @@ php artisan migrate
 ```
 
 ## Setup
-1. [[Refresh Services]]
-
+1. [[Connectors]]
+2. [[Services]]
+3. [[Fulfillment Methods]]
+4. [[Shipments]]
 
