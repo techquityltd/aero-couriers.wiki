@@ -11,6 +11,7 @@
 * [[UPS]]
 * [[FedEx]]
 * [[Royal Mail]]
+* [[DPD]]
 
 ## Development
 - [[Creating a new courier]]
