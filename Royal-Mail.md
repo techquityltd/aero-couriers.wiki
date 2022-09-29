@@ -17,17 +17,17 @@ Each Royal Mail service can have additional setup, this is configured as an addi
 <img width="1219" alt="Screenshot 2022-09-29 at 09 39 53" src="https://user-images.githubusercontent.com/70376781/192983774-fc610963-52d9-4136-a0c4-e9c291ec9389.png">
 
 
-Available:
-* package_type
-* send_notifications_to
-* service_register_code
-* consequential_loss
-* receive_email_notification
-* receive_sms_notification
-* guaranteed_saturday_delivery
-* request_signature_upon_delivery
-* is_local_collect
-* is_delivery_duty_paid
+**Available:**
+* ``package_type`` - default: undefined. letter largeLetter smallParcel mediumParcel parcel documents
+* ``send_notifications_to`` sender recipient billing
+* ``service_register_code`` string <= 2 characters
+* ``consequential_loss`` integer <int32> [ 0 .. 10000 ]
+* ``receive_email_notification`` boolean
+* ``receive_sms_notification`` boolean
+* ``guaranteed_saturday_delivery`` boolean
+* ``request_signature_upon_delivery`` boolean
+* ``is_local_collect`` boolean
+* ``is_delivery_duty_paid`` boolean
 
 ## Setup
 1. [[Connectors]]
