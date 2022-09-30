@@ -10,6 +10,9 @@ Run the migrations (only required when first courier is installed)
 ```shell
 php artisan migrate
 ```
+
+If using a database queue connection you will need to add a new worker called ``couriers``
+
 ## Optional Setup
 
 Each Royal Mail service can have additional setup, this is configured as an additional attribute on the fulfillment method.
