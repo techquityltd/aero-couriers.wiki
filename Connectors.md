@@ -12,7 +12,7 @@ Connectors are basically authentication details, previously these would be set i
 
 https://user-images.githubusercontent.com/70376781/191926418-9cfe0fea-6955-4714-a970-82d9b0b4976c.mov
 
-## Creating a connector
+## Updating a connector
 1. Follow steps 1 to 3 above.
 2. click <img width="71" alt="Screenshot 2022-09-23 at 10 03 17" src="https://user-images.githubusercontent.com/70376781/191927241-d0d994f1-edfd-4b67-964a-fd664dcad387.png"> next to the connector you wish to update.
 3. Modify the required fields.
