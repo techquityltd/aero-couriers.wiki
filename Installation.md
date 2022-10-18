@@ -7,3 +7,4 @@ Please see the installation section on the required courier for installation inf
 - [[UPS]]
 - [[FedEx]]
 - [[Royal Mail]]
+- [[DPD]]
