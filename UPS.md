@@ -23,3 +23,5 @@ If using a database queue connection you will need to add a new worker called ``
 3. [[Fulfillment Methods]]
 4. [[Shipments]]
 
+## API Docs
+[Shipping Package RESTful Developer Guide.pdf](https://github.com/techquityltd/aero-couriers/files/9810799/Shipping.Package.RESTful.Developer.Guide.pdf)
