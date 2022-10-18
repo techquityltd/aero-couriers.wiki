@@ -1,7 +1,7 @@
 # DPD
 
 ## Installation
-Require the ups package (aero couriers will be added automatically)
+Require the DPD package (aero couriers will be added automatically)
 ```shell
 composer require techquity/aero-dpd
 ```
