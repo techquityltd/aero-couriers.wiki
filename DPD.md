@@ -19,3 +19,8 @@ If using a database queue connection you will need to add a new worker called ``
 3. [[Fulfillment Methods]]
 4. [[Shipments]]
 
+## API Docs
+[DPD API Integration Specification v3.2.pdf](https://github.com/techquityltd/aero-couriers/files/9810912/DPD.API.Integration.Specification.v3.2.pdf)
+
+[DPD Service Codes List APRIL 2020.pdf](https://github.com/techquityltd/aero-couriers/files/9810917/DPD.Service.Codes.List.APRIL.2020.pdf)
+
