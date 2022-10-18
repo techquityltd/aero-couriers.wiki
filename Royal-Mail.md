@@ -38,3 +38,6 @@ Each Royal Mail service can have additional setup, this is configured as an addi
 3. [[Fulfillment Methods]]
 4. [[Shipments]]
 
+## API Docs
+[REST Docs](https://api.parcel.royalmail.com/#operation/)
+[Client Login](https://auth.parcel.royalmail.com/account/login)
