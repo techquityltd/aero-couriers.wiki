@@ -1,7 +1,7 @@
 # FedEx
 
 ## Installation
-Require the ups package (aero couriers will be added automatically)
+Require the FedEx package (aero couriers will be added automatically)
 ```shell
 composer require techquity/aero-fedex
 ```
