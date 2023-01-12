@@ -12,6 +12,7 @@
 * [[FedEx]]
 * [[Royal Mail]]
 * [[DPD]]
+* [[Parcelforce]] (CSV Only)
 
 ## Development
 - [[Creating a new courier]]
