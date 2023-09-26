@@ -13,6 +13,8 @@ php artisan migrate
 
 If using a database queue connection you will need to add a new worker called ``couriers``
 
+Create a folder - royal_mail-labels - under storage/app on both the live and dev sites.
+
 ## Optional Setup
 
 Each Royal Mail service can have additional setup, this is configured as an additional attribute on the fulfillment method.
