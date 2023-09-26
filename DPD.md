@@ -13,6 +13,8 @@ php artisan migrate
 
 If using a database queue connection you will need to add a new worker called ``couriers``
 
+Create a folder - dpd-labels - under storage/app on both the live and dev sites.
+
 ## Setup
 1. [[Connectors]]
 2. [[Services]]
